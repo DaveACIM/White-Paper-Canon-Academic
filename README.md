@@ -26,6 +26,10 @@ The WPCA is a **theoretical architectural proposal**. It offers testable hypothe
 
 The architectural hypothesis can be evaluated without accepting the optional ontological argument in the paper's Preface.
 
+## Companion: Foundational Research Trilogy Suite
+
+The [`foundational-research-trilogy`](foundational-research-trilogy/) folder holds a companion suite of three papers (v1.2, November 2026). It explores the philosophical foundations, human-developmental implications and research pathways related to the WPCA. The WPCA's architectural hypothesis stands on its own: the trilogy is optional reading, and evaluating the WPCA does not depend on it.
+
 ## Contents of this repository
 
 | File | What it is |
