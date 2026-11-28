@@ -4,7 +4,7 @@
 
 **Current version: v1.6 (November 28, 2026)**
 
-- **[Read the paper (PDF)](White-Paper-Canon-Academic_v1.6.pdf)** · [Word version](White-Paper-Canon-Academic_v1.6.docx)
+- **[Read the paper (PDF)](White-Paper-Canon-Academic_v1.6.pdf)** 
 - **[Executive Brief](EXECUTIVE_BRIEF.md)**: a two-page summary
 
 ## The idea in brief
