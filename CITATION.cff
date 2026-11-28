@@ -1,10 +1,12 @@
 cff-version: 1.2.0
-title: "White Paper Canon Academic: A Coherence-First Architecture for Stable Intelligence"
-author:
-
-family-names: Schock
-given-names: David Waterman
-year: 2026
-repository-code: https://github.com/DaveACIM/White-Paper-Canon-Academic
-
+message: "If you use or discuss this work, please cite it as below."
+title: "White Paper Canon Academic: A Coherence-First Architecture for Stable Intelligence at Scale"
+authors:
+  - family-names: Schock
+    given-names: David Waterman
+version: "1.6"
+date-released: "2026-11-28"
 license: Apache-2.0
+repository-code: "https://github.com/DaveACIM/White-Paper-Canon-Academic"
+url: "https://coherentaisystems.org/"
+abstract: "A theoretical architectural proposal: that some AI alignment failures share an architectural cause, fragmented causal authority, and that a single governing criterion from which other objectives derive (Sole Causality) may produce more stable behavior at scale. Includes a pre-specified verification framework and an abandonment condition."

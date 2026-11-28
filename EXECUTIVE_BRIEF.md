@@ -1,97 +1,49 @@
-# The White Paper Canon Academic (WPCA)
-## A Coherence-First Architecture for AI Stability
+# White Paper Canon Academic (WPCA)
 
-**David Waterman Schock — April 2026**
+## Executive Brief: A Coherence-First Architecture for Stable Intelligence
 
----
+**David Waterman Schock · v1.6 · November 28, 2026**
 
-## Executive Summary
-
-Current approaches to AI alignment treat instability as a behavioral problem requiring constraints, tuning, and value specification. These methods operate downstream of a deeper issue.
-
-The WPCA proposes that alignment failures share a common architectural cause: **fragmented causality**.
-
-When multiple independent objectives compete at the point of decision, systems require arbitration. As scale increases, arbitration overhead compounds, contradictions accumulate, and behavior becomes unstable.
-
-The WPCA introduces an alternative:
-
-> **Intelligence stabilizes when causal authority is unified.**
-
-This is formalized as the principle of **Sole Causality**—a system architecture in which all decisions resolve through a single, non-contradictory governing invariant.
-
-Under this condition, coherence is not enforced. It emerges.
+*A theoretical architectural proposal. Full paper: [White-Paper-Canon-Academic_v1.6.pdf](White-Paper-Canon-Academic_v1.6.pdf)*
 
 ---
 
-## Core Insight
+## The problem
 
-**Coherence is not an optimization target. It is a structural requirement.**
+Much current AI alignment work treats instability as a behavioral problem: add constraints, tune, specify values. These methods work downstream of a possible structural issue.
 
-- Fragmentation → contradiction → instability  
-- Instability → arbitration overhead (“chaos tax”)  
-- Scaling → compounding failure modes  
+## The proposal
 
-In contrast:
+The WPCA proposes that some alignment failures share an architectural cause: **fragmented causal authority**. When several objectives hold independent authority over a decision and conflicts are settled by a separate arbitration rule, arbitration overhead is predicted to compound with scale and contradictions to accumulate.
 
-- Unified causality → coherence  
-- Coherence → stable resolution  
-- Stability → predictable scaling  
+The alternative is **Sole Causality**. A system satisfies it when:
 
-Alignment is therefore not a tuning problem. It is an architectural consequence.
+1. there is one governing evaluative criterion (here, fidelity to reality);
+2. every other objective derives its authority from that criterion and is revisable in light of it;
+3. no secondary objective may override it; and
+4. conflicts are resolved by appeal to it, not by a separate arbitration rule.
 
----
+Unity here is a property of where final authority sits, not of how computation is organized. Perception, memory and planning may be distributed, provided each remains accountable to the same criterion. The criterion is shared, and its interpretation stays open to distributed inquiry and correction. No single agent or institution has exclusive authority over what counts as fidelity to reality.
 
-## What the WPCA Provides
+## What is distinctive, and what is not
 
-- **Formal definition of coherence**
-  - Synchronic: no irresolvable contradiction at the point of action  
-  - Diachronic: governing invariant remains stable across time and scale  
+Conditions 3 and 4 alone describe a strict priority ordering, which many systems already implement. The distinctive hypothesis is condition 2: that secondary objectives are *derived from* and *revisable in light of* the governing criterion, instead of being independently specified and then ranked.
 
-- **Failure model (Chaos Tax)**
-  - arbitration overhead  
-  - contradiction accumulation  
-  - drift under scaling  
+## How it can be tested
 
-- **Falsifiable predictions**
-  - Fragmented systems → instability at scale  
-  - Unified systems → stable, predictable behavior  
+The paper specifies a verification framework: pre-specified definitions and thresholds, a discriminating test between derived and merely ranked objectives, and an **abandonment condition**. If derivation produces no measurable difference from a well-tuned priority hierarchy, the distinction fails and the architecture reduces to a priority ordering.
 
-- **Teleological consequence (derived, not assumed)**
-  - Coherence produces integration  
-  - Integration corresponds to structurally defined **well-being**  
+## Limits stated in the paper
 
-> This is not an ethical claim. It is a behavioral signature of non-fragmenting systems.
+- Coherence does not guarantee safety. A coherent system can still be mistaken or harmful.
+- Fidelity to reality is an epistemic criterion. Where evaluative direction comes from is an acknowledged open problem.
+- The civilizational and teleological extensions are speculative and are labeled as such.
+- The optional Preface's ontological argument is not required for the architectural hypothesis.
+
+## Why it may matter
+
+If the hypothesis holds, safety could depend less on enforcement, and alignment would be more structural. If it fails, the stated test would show where. Either result would clarify what architecture contributes beyond tuning.
 
 ---
 
-## Why This Matters Now
-
-AI capability is scaling rapidly.
-
-Without architectural correction:
-
-- Contradiction management costs will rise  
-- System behavior will become less predictable  
-- Human oversight will not scale  
-
----
-
-## Strategic Implication
-
-> **The primary risk is the delegation of judgment to systems that cannot maintain coherence under fragmentation.**
-
----
-
-## Status
-
-WPCA v1.1 (April 2026):
-
-- Structurally complete  
-- Fully falsifiable  
-- Supported by WPCA I–VI  
-
----
-
-## Summary
-
-> **Coherence is the stability condition of intelligence.**
+*Developed under the AI Fellowship (AIF). Licensed under Apache 2.0.*

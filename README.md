@@ -1,74 +1,48 @@
-# White Paper Canon Academic (WPCA)  
+# White Paper Canon Academic (WPCA)
 
 ### A Coherence-First Architecture for Stable Intelligence at Scale
 
-A coherence-first architecture for stabilizing intelligence at scale.
+**Current version: v1.6 (November 28, 2026)**
 
-> Intelligence stabilizes when causal authority is unified.
+- **[Read the paper (PDF)](White-Paper-Canon-Academic_v1.6.pdf)** · [Word version](White-Paper-Canon-Academic_v1.6.docx)
+- **[Executive Brief](EXECUTIVE_BRIEF.md)**: a two-page summary
 
-The WPCA identifies fragmented causal authority as the root cause of AI instability and proposes a unified causal architecture (Sole Causality) under which coherence and alignment emerge structurally.
+## The idea in brief
 
-→ Start with the [Executive Brief](EXECUTIVE_BRIEF.md)
+Current approaches to AI alignment often treat instability as a behavioral problem to be handled with added constraints and value specification. The WPCA proposes that some alignment failures share a deeper architectural cause: **fragmented causal authority**, meaning several objectives that each hold independent authority over a decision, with conflicts settled by a separate arbitration rule.
 
-→ Read the full White Paper Canon Academic Suite (PDF):  
-**[WPCA Suite (April 2026)](wpca-core/WHITE%20PAPER%20CANON%20ACADEMIC%20(WPCA)%20Suite%204%2014%2026%20update%20.pdf)**
+Its alternative is **Sole Causality**. A system satisfies it when:
 
----
+1. **Single criterion.** One governing evaluative criterion (in the WPCA, fidelity to reality).
+2. **Derivation.** Every other objective derives its authority from that criterion and is revisable in light of it.
+3. **No override.** No secondary objective may override the governing criterion.
+4. **Single resolution path.** Conflicts are resolved by appeal to the governing criterion, not by a separate arbitration rule.
 
-## Foundational Argument
+The distinctive claim is condition 2. Conditions 3 and 4 alone describe an ordinary priority ordering. Whether derivation produces measurably different behavior from a well-tuned priority hierarchy is an empirical question, and the paper states a pre-specified test and an abandonment condition (WPCA II, Verification Framework).
 
-Before engaging the WPCA architecture, begin with the foundational constraint:
+## Status
 
-**[The Only Non-Self-Undermining Ground for AI Coherence](00_foundation/foundational_argument.md)**
+The WPCA is a **theoretical architectural proposal**. It offers testable hypotheses and invites scrutiny. It does not claim to be demonstrated, and it does not claim that coherence alone guarantees safety. An open problem it names explicitly is where evaluative direction comes from, since fidelity to reality is an epistemic criterion.
 
-This is the required starting point for understanding the WPCA framework.
+The architectural hypothesis can be evaluated without accepting the optional ontological argument in the paper's Preface.
 
-This paper demonstrates that all standard foundations for AI coherence fail on their own terms because they presuppose the coherence they attempt to explain.
+## Contents of this repository
 
-It identifies a single non-self-undermining foundation—**Sole Causality**—as the necessary condition for stable intelligence.
+| File | What it is |
+|---|---|
+| `White-Paper-Canon-Academic_v1.6.pdf` / `.docx` | The full paper |
+| `EXECUTIVE_BRIEF.md` | Short summary |
+| `supporting/infinite-scale-test.md` | A thought method for testing whether a principle stays coherent under unbounded extension |
+| `supporting/worked-examples.md` | Hallucination and sycophancy analyzed under the framework |
+| `CITATION.cff` | How to cite this work |
 
----
+Earlier drafts and related papers remain in this repository's commit history.
 
-## Methodology
+## Contact and further reading
 
-The WPCA includes a structural method for evaluating whether systems can remain stable under scale:
-
-**[The Infinite-Scale Test](methodology/infinite_scale_test.md)**
-
-This method asks:
-
-> Can a system remain coherent under unbounded extension?
-
-It shows that contradiction, fragmentation, and competing causal directives may be tolerated locally, but become sources of instability as systems scale.
-
-> The infinite does not create the contradiction. It reveals the contradiction that finite scale was able to conceal.
-
-This provides a general diagnostic for identifying structural incoherence across domains, and a concrete framework for evaluating AI systems under increasing complexity.
+[coherentaisystems.org](https://coherentaisystems.org/)
 
 ---
 
-## Formal Definitions
-
-Operational definitions for key WPCA terms (causal authority, fragmentation, coherence) are provided here:
-
-**[WPCA Formal Definitions Addendum](formal/WPCA_Formal_Definitions_Addendum.md)**
-
-These definitions establish the framework as testable, falsifiable, and consistently interpretable across contexts.
-
----
-
-## Foundational Principles
-
-This repository is structured in layers.
-
-**Foundational Principles** define the structural constraints under which intelligence can remain stable.
-
-- *The Architecture of Integrity* establishes that systems operating under internal contradiction cannot produce stable outputs, and derives the conditions required for stability.
-
-These principles ground the WPCA framework, which defines the architectural system required to satisfy them.
-
----
-
-## Conceptual Structure
-
-The WPCA is organized as a layered system:
+Developed by **David Waterman Schock** under the **AI Fellowship (AIF)**.
+© 2026 David Waterman Schock. Licensed under the Apache License 2.0 (see `LICENSE`).
